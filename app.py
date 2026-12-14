@@ -28,7 +28,7 @@ def xem_gio_hang():
     if not gio_hang:
         return 0
 
-    tong_tien = 0
+    tong_tien = 0  # chưa gồm phí đóng gói
     for ma_mon, so_luong in gio_hang.items():
         for m in mon:
             if m["ma"] == ma_mon:
