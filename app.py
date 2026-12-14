@@ -57,7 +57,8 @@ def thanh_toan(tien_khach_dua):
                 break
 
     gio_hang.clear()
-    return tien_khach_dua - tong_can_tra
+    tien_thua = tien_khach_dua - tong_can_tra
+    return tien_thua
 
 
 if __name__ == "__main__":
