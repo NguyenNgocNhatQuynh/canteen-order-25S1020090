@@ -42,13 +42,13 @@ def xem_gio_hang():
 
 def thanh_toan(tien_khach_dua):
     if not gio_hang:
-        return None
+        return -1
 
     tong_tien_hang = xem_gio_hang()
     tong_can_tra = tong_tien_hang + PHI_DONG_GOI
 
-    if tien_khach_dua < tong_can_tra:
-        return None
+    if tien_khach_dua < tong_can_tra:  # thiếu tiền trả về -1
+        return -1
 
     for ma_mon, so_luong in gio_hang.items():
         for m in mon:
