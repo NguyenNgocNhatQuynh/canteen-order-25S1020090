@@ -47,7 +47,7 @@ def thanh_toan(tien_khach_dua):
     tong_tien_hang = xem_gio_hang()
     tong_can_tra = tong_tien_hang + PHI_DONG_GOI
 
-    if tien_khach_dua < tong_can_tra:
+    if tien_khach_dua < tong_can_tra:  # thiếu tiền trả về -1
         return -1
 
     for ma_mon, so_luong in gio_hang.items():
