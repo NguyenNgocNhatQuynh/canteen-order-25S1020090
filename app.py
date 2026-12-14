@@ -6,7 +6,7 @@ mon = [
     {"ma": "M03", "ten": "Trà đá", "gia": 5000, "con_lai": 20},
 ]
 
-gio_hang = {}  # mã món -> số lượng trong giỏ
+gio_hang = {}  # mã món -> số lượng trong giỏ (chỉ lưu khi hợp lệ)
 
 
 def them_vao_gio(ma_mon, so_luong):
