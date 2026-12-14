@@ -6,11 +6,22 @@ mon = [
     {"ma": "M03", "ten": "Trà đá", "gia": 5000, "con_lai": 20},
 ]
 
-gio_hang = {}  # mã món -> số lượng trong giỏ
+gio_hang = {}  # mã món -> số lượng trong giỏ (chỉ lưu khi hợp lệ)
 
 
 def them_vao_gio(ma_mon, so_luong):
-    pass
+    if so_luong <= 0:
+        return False
+
+    for m in mon:
+        if m["ma"] == ma_mon:
+            so_luong_moi = gio_hang.get(ma_mon, 0) + so_luong
+            if so_luong_moi > m["con_lai"]:
+                return False
+            gio_hang[ma_mon] = so_luong_moi
+            return True
+
+    return False
 
 
 def xem_gio_hang():
